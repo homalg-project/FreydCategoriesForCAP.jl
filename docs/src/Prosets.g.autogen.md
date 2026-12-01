@@ -2,8 +2,6 @@
 ```jldoctest Prosets.g
 julia> using MatricesForHomalg, CAP, MonoidalCategories, LinearAlgebraForCAP, AdditiveClosuresForCAP, LinearClosuresForCAP, CartesianCategories, Toposes, FinSetsForCAP, FreydCategoriesForCAP
 
-julia> # extracted from examples/Prosets.g
-
 julia> K = [ [1, 1, 1], [0, 1, 1], [0, 1, 1] ];
 
 julia> L = [ [1, 1, 0], [0, 1, 1], [0, 0, 1] ];

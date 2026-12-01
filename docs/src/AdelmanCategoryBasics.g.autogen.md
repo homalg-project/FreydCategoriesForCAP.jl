@@ -2,8 +2,6 @@
 ```jldoctest AdelmanCategoryBasics.g
 julia> using MatricesForHomalg, CAP, MonoidalCategories, LinearAlgebraForCAP, AdditiveClosuresForCAP, LinearClosuresForCAP, CartesianCategories, Toposes, FinSetsForCAP, FreydCategoriesForCAP
 
-julia> # extracted from examples/AdelmanCategoryBasics.g
-
 julia> R = HomalgRingOfIntegers();
 
 julia> rows = CategoryOfRows( R );
@@ -94,8 +92,6 @@ true
 
 ```jldoctest AdelmanCategoryBasics.g
 julia> using MatricesForHomalg, CAP, MonoidalCategories, LinearAlgebraForCAP, AdditiveClosuresForCAP, LinearClosuresForCAP, CartesianCategories, Toposes, FinSetsForCAP, FreydCategoriesForCAP
-
-julia> # extracted from examples/AdelmanCategoryBasics.g
 
 julia> R = HomalgRingOfIntegers();
 
