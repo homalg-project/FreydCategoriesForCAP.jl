@@ -7,7 +7,7 @@ authors = [
 ]
 
 # Transpiled from GAP's FreydCategoriesForCAP v2026.12-01
-version = "0.2.9"
+version = "0.2.10"
 
 # Current dependencies of GAP's FreydCategoriesForCAP v2026.12-01
 # NeededOtherPackages:
@@ -42,12 +42,12 @@ julia = "1.11"
 MatricesForHomalg = "0.1"
 CAP = "~0.8.15"
 MonoidalCategories = "~0.2.11, 0.3"
-LinearAlgebraForCAP = "0.2"
+LinearAlgebraForCAP = "~0.2.7"
 AdditiveClosuresForCAP = "0.2"
 LinearClosuresForCAP = "0.2"
 CartesianCategories = "0.1, 0.2, 0.3, 0.4"
 Toposes = "0.1"
-FinSetsForCAP = "0.3"
+FinSetsForCAP = "0.3, 0.4"
 
 [extras]
 Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"

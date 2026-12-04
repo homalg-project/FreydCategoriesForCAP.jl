@@ -176,7 +176,7 @@ if (false)
 #! The output is a morphism in <A>cat</A> constructed as follows:
 #! * If the source of the relation morphism $\rho_S$ of <A>S</A> is zero, then the morphism datum of the output is constructed via
 #!   <C>RandomMorphismWithFixedSourceAndRangeByList</C>(<C>Range</C>($\rho_S$), <C>Range</C>($\rho_R$), <A>L</A>) where $\rho_R$ is the relation morphism of <A>R</A>.
-#! * Otherwise, the output is $\nu^[-1]_[S,R](\eta):S \to R$ where
+#! * Otherwise, the output is $\nu^{-1}_{S,R}(\eta):S \to R$ where
 #!   $\eta:1\to H(S,R)$ is a random morphism constructed via <C>RandomMorphismWithFixedSourceAndRangeByList</C>($1$,$H(S,R)$,<A>L</A>).
 #! @Returns  a morphism in a Freyd category
 #! @Arguments S, R, L
@@ -188,7 +188,7 @@ if (false)
 #! The output is a morphism in <A>cat</A> constructed as follows:
 #! * If the source of the relation morphism $\rho_S$ of <A>S</A> is zero, then the morphism datum of the output is constructed via
 #!   <C>RandomMorphismWithFixedSourceAndRangeByInteger</C>(<C>Range</C>($\rho_S$), <C>Range</C>($\rho_R$), <A>n</A>) where $\rho_R$ is the relation morphism of <A>R</A>.
-#! * Otherwise, the output is $\nu^[-1]_[S,R](\eta):S \to R$ where
+#! * Otherwise, the output is $\nu^{-1}_{S,R}(\eta):S \to R$ where
 #!   $\eta:1\to H(S,R)$ is a random morphism constructed via <C>RandomMorphismWithFixedSourceAndRangeByInteger</C>($1$,$H(S,R)$,<A>n</A>).
 #! @Returns  a morphism in a Freyd category
 #! @Arguments S, R, n
@@ -271,8 +271,8 @@ end;
 #! @Description
 #! The arguments are two objects <A>a</A> and <A>b</A> of a Freyd category <A>cat</A>.
 #! Assume that the relation morphism for $a$ is $\alpha \colon R_A \to A$, then we have the exact sequence
-#! $0 \to \mathrm[\underline[Hom]] \left( a,b \right) \to \mathrm[\underline[Hom]](A, b) \to \mathrm[\underline[Hom]](R_A, b)$. The embedding of $\mathrm[\underline[Hom]]( a, b )$ 
-#! into $\mathrm[\underline[Hom]](A, b)$ is the internal Hom-embedding. This method returns this very map.
+#! $0 \to \mathrm{\underline{Hom}} \left( a,b \right) \to \mathrm{\underline{Hom}}(A, b) \to \mathrm{\underline{Hom}}(R_A, b)$. The embedding of $\mathrm{\underline{Hom}}( a, b )$ 
+#! into $\mathrm{\underline{Hom}}(A, b)$ is the internal Hom-embedding. This method returns this very map.
 #! @Returns a (mono)morphism
 #! @Arguments cat, a, b
 @DeclareOperation( "INTERNAL_HOM_EMBEDDING",

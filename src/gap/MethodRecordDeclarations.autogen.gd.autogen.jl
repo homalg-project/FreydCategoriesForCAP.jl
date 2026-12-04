@@ -16,7 +16,7 @@
 #! to the category for the basic operation `EpimorphismFromSomeProjectiveObjectForKernelObject`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( alpha ) \mapsto \mathtt[EpimorphismFromSomeProjectiveObjectForKernelObject](alpha)$.
+#! $F: ( alpha ) \mapsto \mathtt{EpimorphismFromSomeProjectiveObjectForKernelObject}(alpha)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddEpimorphismFromSomeProjectiveObjectForKernelObject",
@@ -35,7 +35,7 @@
 #! to the category for the basic operation `EpimorphismFromSomeProjectiveObjectForKernelObjectWithGivenSomeProjectiveObjectForKernelObject`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( alpha, source ) \mapsto \mathtt[EpimorphismFromSomeProjectiveObjectForKernelObjectWithGivenSomeProjectiveObjectForKernelObject](alpha, source)$.
+#! $F: ( alpha, source ) \mapsto \mathtt{EpimorphismFromSomeProjectiveObjectForKernelObjectWithGivenSomeProjectiveObjectForKernelObject}(alpha, source)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddEpimorphismFromSomeProjectiveObjectForKernelObjectWithGivenSomeProjectiveObjectForKernelObject",
@@ -54,7 +54,7 @@
 #! to the category for the basic operation `MonomorphismToSomeInjectiveObjectForCokernelObject`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( alpha ) \mapsto \mathtt[MonomorphismToSomeInjectiveObjectForCokernelObject](alpha)$.
+#! $F: ( alpha ) \mapsto \mathtt{MonomorphismToSomeInjectiveObjectForCokernelObject}(alpha)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddMonomorphismToSomeInjectiveObjectForCokernelObject",
@@ -73,7 +73,7 @@
 #! to the category for the basic operation `MonomorphismToSomeInjectiveObjectForCokernelObjectWithGivenSomeInjectiveObjectForCokernelObject`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( alpha, range ) \mapsto \mathtt[MonomorphismToSomeInjectiveObjectForCokernelObjectWithGivenSomeInjectiveObjectForCokernelObject](alpha, range)$.
+#! $F: ( alpha, range ) \mapsto \mathtt{MonomorphismToSomeInjectiveObjectForCokernelObjectWithGivenSomeInjectiveObjectForCokernelObject}(alpha, range)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddMonomorphismToSomeInjectiveObjectForCokernelObjectWithGivenSomeInjectiveObjectForCokernelObject",
@@ -92,7 +92,7 @@
 #! to the category for the basic operation `SomeInjectiveObjectForCokernelObject`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( arg2 ) \mapsto \mathtt[SomeInjectiveObjectForCokernelObject](arg2)$.
+#! $F: ( arg2 ) \mapsto \mathtt{SomeInjectiveObjectForCokernelObject}(arg2)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddSomeInjectiveObjectForCokernelObject",
@@ -111,7 +111,7 @@
 #! to the category for the basic operation `SomeProjectiveObjectForKernelObject`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( arg2 ) \mapsto \mathtt[SomeProjectiveObjectForKernelObject](arg2)$.
+#! $F: ( arg2 ) \mapsto \mathtt{SomeProjectiveObjectForKernelObject}(arg2)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddSomeProjectiveObjectForKernelObject",

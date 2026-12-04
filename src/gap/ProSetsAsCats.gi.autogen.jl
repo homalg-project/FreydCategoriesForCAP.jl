@@ -29,7 +29,7 @@
 
     for i in (1):(l)
       if (@not IsSubset([0, 1], SetGAP(incidence_matrix[i])))
-        return [ false, "Incidence matrix must have entries in [0, 1]" ];
+        return [ false, "Incidence matrix must have entries in {0, 1}" ];
       end;
 
       if (@not IsSubset(SetGAP(Positions(sqr[i], 0)), SetGAP(Positions(incidence_matrix[i], 0))))

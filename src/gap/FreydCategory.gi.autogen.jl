@@ -1467,7 +1467,7 @@ end; ArgumentNumber = 2 );
     ######################################################################
     #
     # Symmetric Monoidal Structure
-    # (i.e. braiding and its inverse given by B_a,b^[-1] == B_[b,a]
+    # (i.e. braiding and its inverse given by B_a,b^{-1} == B_{b,a}
     #
     ######################################################################
 
@@ -1524,7 +1524,7 @@ end; ArgumentNumber = 2 );
     
     # Given two morphisms \alpha and \beta, this method derives the internal hom, i.e. Hom( \alpha, \beta).
     # Assume that \alpha: a -> a' and \beta: b -> b' and the objects 
-    # a,a',b,b' are given by relation morphisms R_X -> X for x \in \[ a, a', b, b')
+    # a,a',b,b' are given by relation morphisms R_X -> X for x \in \{ a, a', b, b')
     # Then we wish to construct a morphism Hom( a', b ) -> Hom( a, b' ).
     # We construct this morphism by repeating the strategy for the computation of the internal hom on objects.
     # Explicitly, we look at the following diagram
