@@ -7,7 +7,7 @@ authors = [
 ]
 
 # Transpiled from GAP's FreydCategoriesForCAP v2026.12-01
-version = "0.2.10"
+version = "0.2.11"
 
 # Current dependencies of GAP's FreydCategoriesForCAP v2026.12-01
 # NeededOtherPackages:
