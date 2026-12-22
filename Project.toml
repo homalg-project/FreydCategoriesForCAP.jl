@@ -6,10 +6,10 @@ authors = [
 	"Fabian Zickgraf <f.zickgraf@dashdos.com>"
 ]
 
-# Transpiled from GAP's FreydCategoriesForCAP v2026.12-02
-version = "0.2.12"
+# Transpiled from GAP's FreydCategoriesForCAP v2026.12-03
+version = "0.2.13"
 
-# Current dependencies of GAP's FreydCategoriesForCAP v2026.12-02
+# Current dependencies of GAP's FreydCategoriesForCAP v2026.12-03
 # NeededOtherPackages:
 #   CAP >= 2026.07-03
 #   MatricesForHomalg >= 2026.04-01
@@ -18,8 +18,8 @@ version = "0.2.12"
 #   LinearClosuresForCAP >= 2026.04-01
 #   MonoidalCategories >= 2025.08-01
 #   GeneralizedMorphismsForCAP >= 2018.06.15
-# SuggestedOtherPackages:
 #   FinSetsForCAP >= 2023.07-03
+# SuggestedOtherPackages:
 
 [deps]
 MatricesForHomalg = "29b9b1b6-efa6-450e-8188-a5a2c25df071"

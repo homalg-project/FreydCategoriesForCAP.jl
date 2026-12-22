@@ -20,6 +20,8 @@ include( "gap/AdelmanCategory.gi.autogen.jl" );
 
 #= comment for Julia
 include( "gap/GradedModulePresentationsByFreyd/GradedModulePresentationsByFreyd.gi.autogen.jl" );
+
+include( "gap/ProSetsAsCats.gi.autogen.jl" );
 # =#
 
 include( "gap/GradeFiltration.gi.autogen.jl" );
